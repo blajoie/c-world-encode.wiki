@@ -3,7 +3,7 @@
 **Contents**
 
 
-1. **[H5 spec]**
+1. **[[H5 spec|H5 spec]]**
 2.  **[Usage Tips]**
 3.  **[FAQ]**
 4.  **[News]**
