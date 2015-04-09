@@ -1,5 +1,14 @@
 # Welcome to the c-world-encode wiki!
 
-1. [encode/dekkerlab Hi-C HDF5 file format spec](https://github.com/blajoie/c-world-encode/wiki/H5)
+**Contents**
 
-2.  [FAQ](https://github.com/blajoie/c-world-encode/wiki/FAQ)
+
+1. **[H5 spec]**
+2.  **[Usage Tips]**
+3.  **[FAQ]**
+4.  **[News]**
+
+This code has been made available as a part of the ENCODE Consotrium.
+DekkerLab/StamLab
+
+Bryan Lajoie, Noam Kaplan and Job Dekker<br>
