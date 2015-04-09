@@ -1,3 +1,1 @@
-# FAQ
-
 Ask Questions here
