@@ -4,9 +4,9 @@
 
 
 1. **[[H5 spec|H5 spec]]**
-2.  **[Usage Tips]**
-3.  **[FAQ]**
-4.  **[News]**
+2.  **[[Usage Tips|Usage Tips]]**
+3.  **[[FAQ|FAQ]]**
+4.  **[[News|News]]**
 
 This code has been made available as a part of the ENCODE Consotrium.
 DekkerLab/StamLab
